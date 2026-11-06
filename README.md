@@ -25,7 +25,7 @@ keep them honest: permissions, data integrity, privacy and measured results.
 | **Concurrency** | Double booking prevented by locking the hall row inside the transaction; the losing request gets `409 Conflict` — Eventra |
 | **Privacy by design** | A marketplace dashboard that never stores buyer personal data; the Excel import stops on any unexpected column — Fermente Paneli |
 | **AI with guardrails** | AI reads, code decides: 0 confidently-wrong fields on the evaluation set; AI tools that write only after an exact approval phrase — Fortuna Moda, Black Tool |
-| **Measured quality** | 424 test cases in Black Tool, 236 in Fortuna Moda, 189 check scripts in Eventra |
+| **Measured quality** | 424 test cases in Black Tool, 453 in Fortuna Moda, 189 check scripts in Eventra; OWASP ZAP and Playwright checks in Fermente Paneli |
 
 ## Selected work · Black Wool
 
@@ -61,7 +61,7 @@ Catalogue and editorial admin for a comics publisher. Page-flip previews, slug h
 ### [Fermente Paneli](https://github.com/aeg58/fermente-panel-case-study)
 <sub>Project Lead & Developer · on its own server</sub>
 
-Read-only sales, profit and payout-audit dashboard across Trendyol and Hepsiburada. GET-only collector; no buyer personal data stored.
+Sales, profit and payout-audit dashboard across Trendyol and Hepsiburada. Never touches prices, stock or listings; its one write, a customer-question answer, goes out after a preview and a second click. No buyer personal data stored.
 
 <img src="https://img.shields.io/badge/Next.js-16-14232c?style=flat-square&logo=nextdotjs"> <img src="https://img.shields.io/badge/libSQL-14232c?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/read--only-by%20design-1f6f8b?style=flat-square">
 </td>
@@ -73,7 +73,7 @@ Read-only sales, profit and payout-audit dashboard across Trendyol and Hepsibura
 ### [Fortuna Moda](https://github.com/aeg58/fortuna-moda-case-study)
 <sub>Project Lead & Developer · panel live since Oct 2026</sub>
 
-WhatsApp and Instagram orders turned into checked DHL eCommerce shipments. AI reads, code decides; 236 test cases.
+WhatsApp and Instagram orders turned into checked DHL eCommerce shipments, labels printed in the shop from the panel. AI reads, code decides; 453 test cases.
 
 <img src="https://img.shields.io/badge/Next.js-16-14232c?style=flat-square&logo=nextdotjs"> <img src="https://img.shields.io/badge/PostgreSQL-14232c?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/OCR-local%20model-1f6f8b?style=flat-square">
 </td>
