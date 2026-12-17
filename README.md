@@ -4,6 +4,7 @@
 </picture>
 
 <p>
+  <a href="https://thegedik.com"><img src="https://img.shields.io/badge/Website-thegedik.com-7e2016?style=flat-square" alt="Website"></a>
   <a href="https://www.linkedin.com/in/alierdemgedik/"><img src="https://img.shields.io/badge/LinkedIn-alierdemgedik-1f6f8b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:alierdemgdk58@gmail.com"><img src="https://img.shields.io/badge/Email-alierdemgdk58%40gmail.com-14232c?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Based%20in-Istanbul%2C%20T%C3%BCrkiye-1f6f8b?style=flat-square" alt="Istanbul, Türkiye">
