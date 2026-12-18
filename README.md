@@ -13,7 +13,7 @@
 Third-year Software Engineering student in a fully English-taught program and part-time Junior
 Software Engineer at **Black Wool** since January 2026. I build business systems for real clients,
 from the first requirements meeting to the release pipeline, and I care most about the parts that
-keep them honest: permissions, data integrity, privacy and measured results.
+keep them honest: permissions, data integrity, privacy and measured results. Portfolio: [thegedik.com](https://thegedik.com).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
@@ -24,9 +24,9 @@ keep them honest: permissions, data integrity, privacy and measured results.
 |---|---|
 | **Authorization** | 104 permissions across 36 sections, database-defined roles, field-level visibility for ID numbers and payments — Eventra |
 | **Concurrency** | Double booking prevented by locking the hall row inside the transaction; the losing request gets `409 Conflict` — Eventra |
-| **Privacy by design** | A marketplace dashboard that never stores buyer personal data; the Excel import stops on any unexpected column — Fermente Paneli |
+| **Privacy by design** | A marketplace dashboard whose database has no fields for buyer names, addresses, phones or e-mails; the Excel import stops on any unexpected column — Fermente Paneli |
 | **AI with guardrails** | AI reads, code decides: 0 confidently-wrong fields on the evaluation set; AI tools that write only after an exact approval phrase — Fortuna Moda, Black Tool |
-| **Measured quality** | 424 test cases in Black Tool, 453 in Fortuna Moda, 189 check scripts in Eventra; OWASP ZAP and Playwright checks in Fermente Paneli |
+| **Measured quality** | 424 test cases in Black Tool, 453 in Fortuna Moda, 196 check scripts in Eventra; OWASP ZAP and Playwright checks in Fermente Paneli |
 
 ## Selected work · Black Wool
 
@@ -38,9 +38,9 @@ Source code is private; every link is a public case study with masked screenshot
 <a href="https://github.com/aeg58/eventra-case-study"><img src="assets/projects/eventra.jpg" alt="Eventra reservation calendar" width="100%"></a>
 
 ### [Eventra](https://github.com/aeg58/eventra-case-study)
-<sub>Project Lead & Developer · in production since Sep 2026 · v1.2.0</sub>
+<sub>Project Lead & Developer · in production since Sep 2026 · v1.7.8</sub>
 
-Reservation, finance and operations platform a wedding venue runs its daily business on — calendar across two branches, settings-driven booking form, deposits and cash boxes, contracts as server-side PDFs, 13 reports, QR menu and digital business card. 56 models · 109 API routes · 72 screens.
+Reservation, finance and operations platform a wedding venue runs its daily business on — calendar across two branches, settings-driven booking form, deposits and cash boxes, contracts as server-side PDFs, 13 reports, QR menu and digital business card. 60 models · 119 API routes · 74 screens.
 
 <img src="https://img.shields.io/badge/Next.js-16-14232c?style=flat-square&logo=nextdotjs"> <img src="https://img.shields.io/badge/Prisma-7-14232c?style=flat-square&logo=prisma"> <img src="https://img.shields.io/badge/MySQL-8.4-14232c?style=flat-square&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/RBAC-104%20permissions-1f6f8b?style=flat-square"> <a href="https://github.com/aeg58/eventra-case-study"><img src="https://img.shields.io/badge/Read%20the%20case%20study-%E2%86%92-1f6f8b?style=flat-square&logo=github"></a>
 </td>
@@ -52,7 +52,7 @@ Reservation, finance and operations platform a wedding venue runs its daily busi
 ### [BAOBAB](https://github.com/aeg58/baobab-case-study)
 <sub>Developer · live since Oct 2026</sub>
 
-Catalogue and editorial admin for a comics publisher. Page-flip previews, slug history with permanent redirects, JSON-LD in 12 schema.org types.
+Catalogue and editorial admin for a comics publisher. Page-flip previews, slug history with permanent redirects, structured data (JSON-LD).
 
 <img src="https://img.shields.io/badge/Next.js-16-14232c?style=flat-square&logo=nextdotjs"> <img src="https://img.shields.io/badge/SQLite-14232c?style=flat-square&logo=sqlite&logoColor=white"> <a href="https://baobabyayinlari.com"><img src="https://img.shields.io/badge/Live%20site-baobabyayinlari.com-2e7d32?style=flat-square"></a>
 </td>
@@ -60,9 +60,9 @@ Catalogue and editorial admin for a comics publisher. Page-flip previews, slug h
 <a href="https://github.com/aeg58/fermente-panel-case-study"><img src="assets/projects/fermente.jpg" alt="Fermente Paneli overview" width="100%"></a>
 
 ### [Fermente Paneli](https://github.com/aeg58/fermente-panel-case-study)
-<sub>Project Lead & Developer · on its own server</sub>
+<sub>Project Lead & Developer · in use on its own server · v1.5.0</sub>
 
-Sales, profit and payout-audit dashboard across Trendyol and Hepsiburada. Never touches prices, stock or listings; its one write, a customer-question answer, goes out after a preview and a second click. No buyer personal data stored.
+Sales, profit and payout-audit dashboard across Trendyol and Hepsiburada. Never touches prices, stock or listings; its one write, a customer-question answer, goes out after a preview and a second click. No database fields for buyer names or addresses.
 
 <img src="https://img.shields.io/badge/Next.js-16-14232c?style=flat-square&logo=nextdotjs"> <img src="https://img.shields.io/badge/libSQL-14232c?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/read--only-by%20design-1f6f8b?style=flat-square">
 </td>
@@ -72,7 +72,7 @@ Sales, profit and payout-audit dashboard across Trendyol and Hepsiburada. Never 
 <a href="https://github.com/aeg58/fortuna-moda-case-study"><img src="assets/projects/fortuna.jpg" alt="Fortuna Moda order list" width="100%"></a>
 
 ### [Fortuna Moda](https://github.com/aeg58/fortuna-moda-case-study)
-<sub>Project Lead & Developer · panel live since Oct 2026</sub>
+<sub>Project Lead & Developer · panel live since Oct 2026 · v1.30.1</sub>
 
 WhatsApp and Instagram orders turned into checked DHL eCommerce shipments, labels printed in the shop from the panel. AI reads, code decides; 453 test cases.
 
@@ -82,7 +82,7 @@ WhatsApp and Instagram orders turned into checked DHL eCommerce shipments, label
 <a href="https://github.com/aeg58/black-tool-case-study"><img src="assets/projects/black-tool.svg" alt="Black Tool gateway diagram" width="100%"></a>
 
 ### [Black Tool](https://github.com/aeg58/black-tool-case-study)
-<sub>Project Lead & Developer · internal tool</sub>
+<sub>Project Lead & Developer · internal tool · runs locally</sub>
 
 MCP gateway that lets an AI assistant read client ad and marketplace accounts brand by brand. 16 of 19 tools read-only; writes need `YAZMA OK` and start paused.
 
@@ -101,9 +101,9 @@ MCP gateway that lets an AI assistant read client ad and marketplace accounts br
 ### [2ndBrain](https://github.com/aeg58/second-brain-case-study)
 <sub>Personal project · Designer & Developer · in daily use</sub>
 
-A personal knowledge system that gives my AI coding sessions a memory: sessions, documents, chats and voice notes are masked into an Obsidian vault, searched in Turkish with keyword + vector ranking, and injected into every Claude Code session through hooks. Measured on a 189-question evaluation set written by an independent agent: the right page is in the top 5 for **94.7%** of questions.
+A personal knowledge system that gives my AI coding sessions a memory: sessions, documents, chats and voice notes are masked into an Obsidian vault, searched in Turkish with keyword + vector ranking, and injected into every Claude Code session through hooks. Measured on 21 Oct 2026 with a 189-question evaluation set written by a separate agent: a relevant item is in the top 5 (item-level hit@5) for **94.7%** of questions.
 
-<img src="https://img.shields.io/badge/Python-standard%20library-14232c?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-FTS5%20%2B%20vectors-14232c?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Claude%20Code-hooks-1f6f8b?style=flat-square"> <img src="https://img.shields.io/badge/tests-358-1f6f8b?style=flat-square"> <a href="https://github.com/aeg58/second-brain-case-study"><img src="https://img.shields.io/badge/Read%20the%20case%20study-%E2%86%92-1f6f8b?style=flat-square&logo=github"></a>
+<img src="https://img.shields.io/badge/Python-standard%20library-14232c?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-FTS5%20%2B%20vectors-14232c?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Claude%20Code-hooks-1f6f8b?style=flat-square"> <img src="https://img.shields.io/badge/tests-683-1f6f8b?style=flat-square"> <a href="https://github.com/aeg58/second-brain-case-study"><img src="https://img.shields.io/badge/Read%20the%20case%20study-%E2%86%92-1f6f8b?style=flat-square&logo=github"></a>
 </td>
 </tr>
 </table>
